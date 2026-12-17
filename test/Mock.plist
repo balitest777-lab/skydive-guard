@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>GuardMock</string>
+<key>CFBundleIdentifier</key><string>local.guardqa.fakepanel</string>
+<key>CFBundleExecutable</key><string>GuardMock</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSUIElement</key><true/>
+</dict></plist>

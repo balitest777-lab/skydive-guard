@@ -1,0 +1,77 @@
+Skydive Guard_by.Sapphire  •  Installation and setup
+2.0 beta 6 for macOS 26 or later on Apple Silicon
+Independent Mac timer  •  Skydive by OpenAI
+
+1. Check compatibility
+
+Open the Apple menu → About This Mac. This build requires an Apple M-series chip and macOS 26 or later. Install ChatGPT for Mac and check that your account has access to Skydive. Complete Skydive setup in ChatGPT. Guard is a separate app. It does not provide a subscription or access to Skydive. The DMG does not run on Windows, Android or Intel Macs.
+
+Upgrading from 1.0? Disable launch at login in Guard Key, quit both apps and replace the old Guard in the same folder. Version 2 includes both functions. Check Start at login in Timer. If upgrading from a previous 2.0 beta, disable its login option and quit it via More. Back up the previous app. macOS may request permissions again. Existing totals are unchanged. Guard uses the version 2 log if available. Otherwise it imports a copy of the 1.0 log and leaves the original intact.
+
+2. Install Guard
+
+• Open Skydive-Guard-2.0-beta6-arm64.dmg.
+• Drag Skydive Guard to Applications. The Read Me folder contains installation and product notes in English and Russian.
+• Eject the mounted disk in Finder. Launch Guard from Applications.
+• Select 🇺🇸 EN or 🇷🇺 RU. The default for a new installation is three minutes. Keep “Start Guard at login” checked if you want Guard to launch automatically. Click “Enable timer”. After an upgrade, you may see the shield immediately. If approval is required, check System Settings → General → Login Items & Extensions.
+• Click Hide. Use the shield or countdown in the menu bar to return to settings. You can also reopen the app in Applications.
+
+If macOS cannot verify the developer
+
+This beta has a local signature only. It has no Developer ID signature or Apple notarization. Prefer a notarized release for general distribution. If unsure about the file, do not open it.
+
+Only if you trust the source and know the file has not been tampered with, try opening it once, then go to System Settings → Privacy & Security. In Security, look for the notice specifically naming Skydive Guard. If Open Anyway is available, click it and confirm opening. This adds an exception for this app only. Keep overall Mac protections on. A managed Mac may prevent exceptions.
+
+Stop if the warning mentions malware, damage or tampering. Do not override those warnings. Obtain a trusted copy or contact your administrator.
+Apple guidance https://support.apple.com/en-us/102445
+
+3. Standard timer
+
+Open Skydive in ChatGPT. Until the session starts, Guard shows “Waiting to start”. Leaving the launcher open does not use any of your timer or add to your stats. Wait 40 seconds before connecting and you still get the full three minutes.
+
+• Voice. The timer starts when Skydive starts listening. If status detection is unavailable, Guard waits for one second of continuous microphone input by the Skydive process. Detecting that activity needs no recording permission. Guard’s own microphone permission is only needed for voice commands.
+• Text. Enable Skydive status and grant Accessibility permission to start automatically on a visible working indicator. Typing a draft does not start a session.
+• If automatic detection is unavailable, click the shield and choose “Start timer” while the Skydive window is open. This starts only the timer. It never sends your request or activates voice. Before a countdown starts, Guard cannot limit the session.
+• Hide Guard and check that the countdown is running in the menu bar. The timer needs no prompt or API key.
+
+The countdown keeps running on pause and while the panel is hidden. When the limit expires, Guard requests a normal quit even during unfinished work. Save your result first. Click “+1 min” to extend the current session or change “Session length” for future sessions. Check the app if Skydive is unresponsive. Guard never force-quits it.
+
+For a basic test, leave the Skydive panel open without connecting or sending a task. Verify that the limit stays unchanged. Select “Start timer” in Guard. After the exit, check Stats → Sessions. Elapsed time from timer start through shutdown is rounded up to the next second. Avoid using important tasks for this test.
+
+4. Auto-quit
+
+Keep “Quit after 10 seconds of idle time” off for tasks that involve waiting. New installations have this option off. Updates retain explicit choices. The input can be empty during loading. If you enable idle exit and Skydive status, Guard can quit after seeing work followed by ten consecutive seconds at an empty prompt with the microphone off. New input, resumed work, lost status or an extension cancel this countdown. The log shows “Idle after work”.
+
+Guard does not track mouse movements. When Skydive is listening, your main limit remains in effect. You can also add the following rule for explicit task outcomes or requests for approval.
+
+Go to Auto-quit → Copy rule. In ChatGPT, open Settings → Skydive → Custom instructions → Edit. Append the text to your existing instructions and save once. Keep any rules about sending, publishing or requesting approval. Replace only the previous exit rule if present. Guard does not send the text, read your ChatGPT settings or edit them.
+
+The rule asks for confirmation before sending or publishing and stops after two failed attempts. Once Skydive verifies a result that will remain available, it should press Control + Option + Command + 9 once. You do not need to press the keys yourself. This depends on Skydive following the instruction.
+
+Only use this rule with Guard running and the shortcut available. Guard registers it during active sessions. If Guard reports a conflict, remove the last paragraph from Skydive settings and use the timer or Stop Skydive button. Remove the rule if you disable Guard. If the only copy of an answer will be in the Skydive panel, ask to save it first. Status detection also responds to visible DONE and STOPPED labels independently of the shortcut.
+
+5. Language, voice and status
+
+RU / EN changes Guard’s interface, speech recognition, spoken replies and suggested rule. Your selection is saved. System dialogs follow macOS settings. If you switch languages, replace the old rule in ChatGPT with the new one.
+
+Voice commands require microphone permission and the matching on-device dictation model. In Timer, click Allow next to Voice commands. If the model is missing, check System Settings → Keyboard → Dictation, then the languages English (United States) or Russian. Turn voice control off and back on after installation. Select EN for US English or RU for Russian. Say one command at a time. Try “Add ten seconds”, “Work for five minutes”, “How much time is left?” or “Timer, end session”. Check the countdown for confirmation. If Skydive’s microphone is on, it may also hear your command.
+
+To check a headset, close Skydive. In Guard, choose Voice → Test voice. Wait for “Listening for commands”, say “Add ten seconds” and pause for two or three seconds. The word “Timer” is optional. “Sound detected” indicates a signal. “Recognized · +10 seconds” confirms the command. The test ends on success or after 90 seconds. You can also click Stop test or hide the Guard window. It leaves your timer and usage history unchanged. If input stops, Guard tries to reconnect up to four times. If it still fails, check System Settings → Sound → Input.
+
+Optional status detection requires the broad macOS Accessibility permission. Guard reads the Skydive interface. An explicit WAITING FOR REPLY status starts a 10-second countdown. DONE or STOPPED allows three seconds before exit. The earlier deadline wins. If the status is unavailable, the short countdown may not start. Silence alone does not end a task.
+
+6. Statistics and automatic reset
+
+Open Stats. Choose Week, Month or Dates for a custom range. Use the arrows for a previous period. Click a bar for details. Ranges longer than 31 days group days into bars. Time is split at local midnight. Sessions count toward the day they started. The detailed log shows their end dates and exit reasons.
+
+Choose Every Monday or First of each month under Reset session log. The default is monthly. If switching schedules would remove older details, Guard asks for confirmation. Only details from the new current period remain. If the app is closed, it resets when reopened. At most 5,000 detailed sessions are kept. Small daily totals remain for the current and 12 previous months so monthly charts work even after weekly resets. Guard only tracks observed time, including pauses. It cannot measure credits.
+
+7. Data and removal
+
+Local data is stored at ~/Library/Application Support/SkydiveGuard/Unified/usage-v2.json. It includes dates, elapsed time, reasons, record IDs and daily totals. Guard does not save audio, screenshots or tasks. Use More for the installation guide and About.
+
+Turn off Guard to suspend timing. To remove the app, remove the added rule in ChatGPT, disable Start at login, choose More → Quit Guard and move it to the Trash. Local data remains on your Mac.
+
+For bugs or feedback, contact @a.i_news_24 on Instagram. Include macOS version and steps to reproduce. Do not send passwords or private tasks.
+https://www.instagram.com/a.i_news_24/
+Skydive help https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac

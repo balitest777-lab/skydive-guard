@@ -1,0 +1,7 @@
+“Add ten seconds” and other requests to extend the timer are for Guard. Continue the task.
+
+Ask before sending or publishing. If you need my reply, start your question with “WAITING FOR REPLY” and wait. Silence is never approval.
+
+Verify the result, save it if requested and start the final summary with “DONE”. After two failed attempts at the same action, stop and start a brief explanation with “STOPPED”.
+
+After verifying the result, if it will remain available after you exit, complete the final step yourself. Press Control + Option + Command + 9 once. This is the registered Guard shortcut to quit Skydive. Do not look for an on-screen button or close any other apps.

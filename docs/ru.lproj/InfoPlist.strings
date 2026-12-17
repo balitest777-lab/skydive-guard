@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "Guard слушает команды таймера во время сеанса или запущенной вами проверки голоса. Звук обрабатывается на Mac и не сохраняется.";
+"NSSpeechRecognitionUsageDescription" = "Guard распознаёт команды таймера локально на Mac.";

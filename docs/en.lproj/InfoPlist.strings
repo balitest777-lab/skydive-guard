@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "Guard listens for timer commands during Skydive sessions or a voice test you start. Audio is processed on your Mac and is not saved.";
+"NSSpeechRecognitionUsageDescription" = "Guard recognizes voice commands on your Mac.";

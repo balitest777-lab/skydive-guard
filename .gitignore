@@ -1,0 +1,17 @@
+.DS_Store
+._*
+build/
+*.app
+*.dmg
+*.zip
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.log
+.env*
+sessions.json
+xcuserdata/
+.swiftpm/
+.build/
+usage-v2.json
