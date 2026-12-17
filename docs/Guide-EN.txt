@@ -27,7 +27,13 @@ Apple guidance https://support.apple.com/en-us/102445
 
 3. Standard timer
 
-Open Skydive in ChatGPT. Until the session starts, Guard shows “Waiting to start”. Leaving the launcher open does not use any of your timer or add to your stats. Wait 40 seconds before connecting and you still get the full three minutes.
+Skydive uses your plan’s allowance while listening in the background, even in silence. If you continue on credits after reaching your limit, ending the session sooner can save credits. It tracks session duration and cannot measure token use, credit charges or exact savings.
+
+OpenAI starts counting usage when you type or Skydive starts listening. Guard waits for listening, a detected task or a manual start. Time in Guard can therefore differ from usage shown by OpenAI.
+OpenAI usage guide
+https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
+
+Open Skydive in ChatGPT. Guard shows “Waiting to start”. Time spent waiting before connecting stays out of Guard’s stats.
 
 • Voice. The timer starts when Skydive starts listening. If status detection is unavailable, Guard waits for one second of continuous microphone input by the Skydive process. Detecting that activity needs no recording permission. Guard’s own microphone permission is only needed for voice commands.
 • Text. Enable Skydive status and grant Accessibility permission to start automatically on a visible working indicator. Typing a draft does not start a session.

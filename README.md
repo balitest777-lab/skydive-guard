@@ -2,30 +2,34 @@
 
 # Skydive Guard
 
-**Give Skydive a time limit on your Mac.** Guard counts down in the menu bar and asks Skydive to quit when time runs out. Your browser, documents and other apps stay open.
+**Left Skydive listening? Guard helps your plan’s allowance last longer and can save credits.** Set a time limit in the Mac menu bar. When it expires, Guard asks Skydive to quit. Your browser, documents and other apps stay open.
 
 [🇷🇺 Описание на русском](README.ru.md) · **[Download for Mac · 2.0 beta 6](https://github.com/balitest777-lab/skydive-guard/releases/tag/v2.0.0-beta.6)** · [Setup guide](docs/Guide-EN.txt)
 
 **Apple Silicon · macOS 26 or later · Requires Skydive in ChatGPT for Mac**
 
-## Why use a timer?
+## How Guard can save credits
 
-[OpenAI explains](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) that background listening uses your allowance even in silence. Clicking the × only minimizes Skydive. If you step away during a task, Guard gives the session an end time.
+[OpenAI explains](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) that background listening counts toward your plan even when you’re silent. Clicking × only minimizes Skydive. If you continue on credits after reaching your limit, OpenAI bills by the second.
 
-Set a three-minute limit and spend 40 seconds typing your request. You still get **all three minutes** when Skydive starts working. Need a little more time? Say **“Add ten seconds”** with voice commands enabled.
+Suppose you step away just as Skydive starts listening. If Guard ends the session after **3 minutes** instead of leaving it listening for 10, you avoid **7 minutes of background listening**. Need more time? With voice commands enabled, say **“Add ten seconds”**.
 
 <p>
   <img src="assets/timer-en-dark.png" alt="Guard waiting for a task with a three-minute limit" width="47%">
   <img src="assets/stats-en.png" alt="Monthly usage chart showing sample session times" width="47%">
 </p>
 
-*Timer settings and monthly stats. The chart uses sample data. Guard measures elapsed time and cannot tell how many credits a task costs or saves.*
+*Timer and monthly stats with sample data. Guard tracks elapsed time. It cannot measure tokens, credits or exact savings.*
 
 ## Get started
+
+[Quick start](docs/Quickstart.md) · [Русская памятка](docs/Quickstart.ru.md)
 
 1. [Open the beta release](https://github.com/balitest777-lab/skydive-guard/releases/tag/v2.0.0-beta.6) and download **Skydive-Guard-2.0-beta6-arm64.dmg**. This beta is locally signed and has no Apple notarization. Read the [installation guide](docs/Guide-EN.txt) and [Apple’s guidance](https://support.apple.com/en-us/102445) before opening it.
 2. Drag **Skydive Guard** to **Applications**, eject the disk image and open Guard. Choose **EN**, select your limit and click **Enable timer**. Click **Hide** to leave just the shield in the menu bar.
 3. Open Skydive in ChatGPT. The default timer starts when Skydive listens. For a typed task, enable **Skydive status** in Guard or click **Start timer**. Check the countdown in the menu bar.
+
+OpenAI starts counting usage when you type or Skydive starts listening. Guard waits for listening, a detected task or a manual start. Time in Guard can therefore differ from usage shown by OpenAI.
 
 The timer needs no custom instructions or API key. Pauses count once the timer starts. **The limit can end unfinished work.** To add a minute, click the countdown and choose **+1 min**. Guard requests a normal quit. An unresponsive app may stay open.
 
@@ -59,7 +63,7 @@ With the macOS 26 SDK and Swift installed, run these commands from the project f
 ./scripts/build.sh
 ```
 
-The app is written to `build/Skydive Guard.app`. [Development guide](docs/Development.md) · [Changes](CHANGELOG.md)
+The app is written to `build/Skydive Guard.app`. [Development guide](docs/Development.en.md) · [About Guard](docs/About-EN.txt) · [Changes](CHANGELOG.md)
 
 ## Privacy and feedback
 

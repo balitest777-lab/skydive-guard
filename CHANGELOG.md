@@ -1,4 +1,4 @@
-# Изменения
+# Changelog · Изменения
 
 ## 2.0 beta 6
 
@@ -17,13 +17,13 @@
 
 ## 2.0 beta 3
 
-- Guard waits for listening or an active task before starting the three-minute default timer. You can start it manually if status detection is unavailable. Idle windows stay out of the statistics.
+- Guard waits for listening or an active task before starting the three-minute default timer. You can start it manually if status detection is unavailable. Idle windows stay out of the statistics. The language switch now shows flags. Upgrading from 1.0 carries over the log when no version 2 data exists.
 - Таймер ждёт начала работы или голосового ввода. Время до подключения не попадает в журнал. Для текстовых задач без доступа к статусам предусмотрена кнопка «Начать отсчёт».
 - Лимит по умолчанию увеличен до трёх минут. В переключателе языка появились флаги 🇷🇺 и 🇺🇸. При обновлении с 1.0 сохраняется журнал, если ещё нет данных версии 2.
 
 ## 2.0 beta 2
 
-- RU / EN switches the interface, dictation, spoken responses and the suggested rule for Skydive. Localized setup guides and About files are included.
+- RU / EN switches the interface, dictation, spoken responses and the suggested rule for Skydive. Guard remembers the language choice. The disk image includes both setup guides and About files. Use the Instagram link in the app to send feedback.
 - Stats shows daily usage by week, month or custom range. Session details clear weekly or monthly. Daily totals stay for 13 months including the current one.
 - Интерфейс, распознавание речи, голосовые ответы и правило Skydive переключаются между русским и английским США. Выбор языка сохраняется.
 - Добавлены график, выбор периода и автоматическая очистка журнала по понедельникам или первым числам месяца. Дневные суммы сохраняются за текущий и 12 предыдущих месяцев.
@@ -31,6 +31,11 @@
 - Добавлены проверки голосовых команд на двух языках и расчётов статистики при переходе на летнее и зимнее время.
 
 ## 2.0 beta 1
+
+- Guard now combines the timer and quit command. A separate Guard Key app is no longer needed.
+- Initial setup offers session length and launch at login. This first beta used a one-minute default.
+- Auto-quit shows a rule you can paste into Skydive’s custom instructions. Voice and status detection have separate switches.
+- Guard pauses protection if an older version is active. This build requires Apple Silicon, macOS 26 or later and access to Skydive in ChatGPT.
 
 - Таймер и команда завершения объединены в одном приложении. Отдельный Guard Key для этой версии не требуется.
 - При первом запуске можно выбрать длительность и запуск при входе в систему. По умолчанию установлен лимит в одну минуту.
