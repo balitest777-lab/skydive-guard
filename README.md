@@ -1,6 +1,9 @@
-<img src="assets/guard-icon.png" width="80" align="right" alt="Skydive Guard shield">
-
-# Skydive Guard
+<h1 align="center">
+  <picture>
+    <source media="(max-width: 540px)" srcset="assets/post-en.webp">
+    <img alt="Skydive Guard" src="assets/cover-en.webp" width="100%">
+  </picture>
+</h1>
 
 **Forgot to stop Skydive? Guard can help you stay within your plan’s limits and save credits.** Set a time limit in the Mac menu bar. When it expires, Guard asks Skydive to quit. Your browser, documents and other apps stay open.
 

@@ -1,6 +1,9 @@
-<img src="assets/guard-icon.png" width="80" align="right" alt="Щит Skydive Guard">
-
-# Skydive Guard
+<h1 align="center">
+  <picture>
+    <source media="(max-width: 540px)" srcset="assets/post-ru.webp">
+    <img alt="Skydive Guard" src="assets/cover-ru.webp" width="100%">
+  </picture>
+</h1>
 
 **Забыли закрыть Skydive? Guard ограничивает время фонового прослушивания и помогает экономить кредиты.** Установите таймер в строке меню Mac. Когда время закончится, Guard попросит Skydive завершить сеанс. Браузер, документы и остальные приложения останутся открытыми.
 
