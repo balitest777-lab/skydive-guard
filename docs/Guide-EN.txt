@@ -27,9 +27,9 @@ Apple guidance https://support.apple.com/en-us/102445
 
 3. Standard timer
 
-Skydive uses your plan’s allowance while listening in the background, even in silence. If you continue on credits after reaching your limit, ending the session sooner can save credits. It tracks session duration and cannot measure token use, credit charges or exact savings.
+Skydive uses your plan’s allowance while listening in the background, even in silence. If you continue using credits after reaching your limit, ending the session sooner can save credits. Guard tracks session duration. It cannot measure token usage, credit charges or exact savings.
 
-OpenAI starts counting usage when you type or Skydive starts listening. Guard waits for listening, a detected task or a manual start. Time in Guard can therefore differ from usage shown by OpenAI.
+OpenAI starts counting usage when you type or Skydive starts listening. Guard waits until it detects that Skydive is listening or working on a task. You can also start the timer manually. The time shown in Guard may therefore differ from the usage reported by OpenAI.
 OpenAI usage guide
 https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
 
@@ -46,7 +46,7 @@ For a basic test, leave the Skydive panel open without connecting or sending a t
 
 4. Auto-quit
 
-Keep “Quit after 10 seconds of idle time” off for tasks that involve waiting. New installations have this option off. Updates retain explicit choices. The input can be empty during loading. If you enable idle exit and Skydive status, Guard can quit after seeing work followed by ten consecutive seconds at an empty prompt with the microphone off. New input, resumed work, lost status or an extension cancel this countdown. The log shows “Idle after work”.
+Keep “Quit after 10 seconds of idle time” off for tasks that involve waiting. This option is off by default on new installations. Updates preserve your choice. The input can be empty during loading. If you enable idle exit and Skydive status, Guard can quit after seeing work followed by ten consecutive seconds at an empty prompt with the microphone off. Guard cancels the countdown if you type, Skydive resumes work, the status disappears or you extend the timer. The log shows “Idle after work”.
 
 Guard does not track mouse movements. When Skydive is listening, your main limit remains in effect. You can also add the following rule for explicit task outcomes or requests for approval.
 
@@ -62,7 +62,7 @@ RU / EN changes Guard’s interface, speech recognition, spoken replies and sugg
 
 Voice commands require microphone permission and the matching on-device dictation model. In Timer, click Allow next to Voice commands. If the model is missing, check System Settings → Keyboard → Dictation, then the languages English (United States) or Russian. Turn voice control off and back on after installation. Select EN for US English or RU for Russian. Say one command at a time. Try “Add ten seconds”, “Work for five minutes”, “How much time is left?” or “Timer, end session”. Check the countdown for confirmation. If Skydive’s microphone is on, it may also hear your command.
 
-To check a headset, close Skydive. In Guard, choose Voice → Test voice. Wait for “Listening for commands”, say “Add ten seconds” and pause for two or three seconds. The word “Timer” is optional. “Sound detected” indicates a signal. “Recognized · +10 seconds” confirms the command. The test ends on success or after 90 seconds. You can also click Stop test or hide the Guard window. It leaves your timer and usage history unchanged. If input stops, Guard tries to reconnect up to four times. If it still fails, check System Settings → Sound → Input.
+To check a headset, close Skydive. In Guard, choose Voice → Test voice. Wait for “Listening for commands”, say “Add ten seconds” and pause for two or three seconds. The word “Timer” is optional. “Sound detected” indicates a signal. “Recognized · +10 seconds” confirms the command. The test ends on success or after 90 seconds. You can also click Stop test or hide the Guard window. The test leaves your timer and usage history unchanged. If input stops, Guard tries to reconnect up to four times. If it still fails, check System Settings → Sound → Input.
 
 Optional status detection requires the broad macOS Accessibility permission. Guard reads the Skydive interface. An explicit WAITING FOR REPLY status starts a 10-second countdown. DONE or STOPPED allows three seconds before exit. The earlier deadline wins. If the status is unavailable, the short countdown may not start. Silence alone does not end a task.
 

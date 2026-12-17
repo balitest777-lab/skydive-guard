@@ -1,9 +1,9 @@
 Skydive Guard_by.Sapphire
 Independent Mac timer • Skydive by OpenAI
 
-Guard helps your Skydive allowance last longer and can save credits by limiting background listening. Set a session limit and Guard will ask Skydive to quit when time runs out. Your browser, documents and other apps stay open. The default is three minutes. The timer starts when Skydive listens, Guard detects work or you start it manually. Pauses count once it starts.
+Guard helps your Skydive allowance last longer and can save credits by limiting background listening. Set a session limit and Guard will ask Skydive to quit when time runs out. Your browser, documents and other apps stay open. The default is three minutes. Guard starts the timer when it detects that Skydive is listening or working on a task. You can also start it manually. Pauses count once it starts.
 
-Skydive uses your plan’s allowance while listening in the background, even in silence. If you continue on credits after reaching your limit, ending the session sooner can save credits. It tracks session duration and cannot measure token use, credit charges or exact savings.
+Skydive uses your plan’s allowance while listening in the background, even in silence. If you continue using credits after reaching your limit, ending the session sooner can save credits. Guard tracks session duration. It cannot measure token usage, credit charges or exact savings.
 How OpenAI counts usage
 https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
 
@@ -11,6 +11,6 @@ Switch between Russian and US English, extend the session by voice and review a 
 
 Runs on Apple Silicon Macs with macOS 26 or later. You need access to Skydive in ChatGPT for Mac. The app does not include Skydive or a subscription. No Windows, Android or Intel Mac build is provided.
 
-Developed by Sapphire. An independent project with no affiliation with or endorsement by OpenAI.
+Sapphire develops Skydive Guard independently. OpenAI does not sponsor or endorse Guard.
 Found a bug or have an idea? Send feedback on Instagram so we can help.
 https://www.instagram.com/a.i_news_24/
